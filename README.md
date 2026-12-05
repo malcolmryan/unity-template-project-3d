@@ -1,2 +1,2 @@
-# Unity Template Project
-Unity 6.3.29f1 Template Project
+# Unity Template 3D Project 
+Version: Unity 6.3.29f1
