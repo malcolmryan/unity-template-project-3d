@@ -25,7 +25,6 @@ public class Logger : MonoBehaviour
 #region State
     private string filename;
     private StreamWriter log;
-    private bool firstMessage = true;
     private JsonSerializerSettings settings = new JsonSerializerSettings { TypeNameHandling = TypeNameHandling.All };
 #endregion
 
